@@ -1,5 +1,21 @@
 # Assessment: React Cards
 
+## Run it
+
+Needs Node 24.15 or newer (22.22.2 or newer also works). The app is built with [Vite](https://vite.dev/).
+
+```sh
+npm ci
+npm start          # development server at http://localhost:3000
+npm test           # tests in watch mode; npm test -- --run runs them once
+npm run build      # production build in build/
+npx vite preview   # serve the build at http://localhost:4173/assessment---react-cards/
+```
+
+The icons come from Font Awesome's CDN, so they need a network connection.
+
+The production build registers a service worker (`build/service-worker.js`, written by `vite.config.js`), so it also loads offline.
+
 In this assessment, you will become more proficient at:
 
 - breaking down a monolithic component into smaller, composable components
